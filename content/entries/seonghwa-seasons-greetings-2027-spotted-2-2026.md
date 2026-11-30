@@ -10,6 +10,7 @@ tags:
 sources:
   - label: "ATEEZ Official X — [📷] 2027 SEASON'S GREETINGS '성화(SEONGHWA)' REAL ATEEZ : SPOTTED #2"
     url: "https://x.com/ATEEZofficial/status/2123627540808187918"
+    embed: true
 related:
 
 ---

@@ -18,6 +18,10 @@ sources:
     url: "https://www.instagram.com/p/DffBy3vK9dk/"
   - label: "KGMA Official Instagram (@kgma_official.kr) — #2026KGMA Artist Message"
     url: "https://www.instagram.com/p/DeJToiUk23p/"
+  - label: "KGMA Official YouTube — '#2026KGMA ATEEZ (에이티즈) - Intro + Drip + BAD + Adrenaline | MUSIC DAY'"
+    url: "https://www.youtube.com/watch?v=vMcqnMdV0hE"
+  - label: "KGMA Official YouTube — '#2026KGMA #ateez #에이티즈 | BACKSTAGE INTERVIEW (FULL)'"
+    url: "https://www.youtube.com/watch?v=qz6Bf0apKPI"
 related:
   - ateez-koreagrand-music-awards-2025
 ---

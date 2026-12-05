@@ -1,5 +1,10 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Pin the root to this project, so Next doesn't look at lockfiles above it.
+  outputFileTracingRoot: path.dirname(fileURLToPath(import.meta.url)),
   images: {
     // Next 16 only allows quality 75 by default; the 星化 mark (Mark.tsx)
     // asks for 90 so its fine chrome glints survive optimization.

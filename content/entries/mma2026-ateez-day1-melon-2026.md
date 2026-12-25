@@ -33,6 +33,8 @@ sources:
     url: "https://x.com/melon/status/2121588957599453586"
   - label: "Melon Official X (@melon) — Good Bye, #MMA2026 DAY1 (ATEEZ handwritten goodbye message)"
     url: "https://x.com/melon/status/2121591631543730444"
+  - label: "Melon YouTube — [#MMA2026] ATEEZ - Hot Trend Award Acceptance Speech"
+    url: "https://www.youtube.com/watch?v=lUPrg57idX0"
 related:
   - mma2026-ateez-invitation-melon-2026
   - up-mv-2026

@@ -19,6 +19,8 @@ sources:
     url: "https://youtu.be/Oac-l5J5Kcs"
   - label: "THE FACT Official YouTube — [2026 TMA] 에이티즈(ATEEZ) 레드카펫｜260919 (Short)"
     url: "https://www.youtube.com/shorts/EwKouoD30Wc"
+  - label: "THE FACT MUSIC AWARDS (TMA) Official YouTube — [2026 더팩트 뮤직 어워즈] ATEEZ (에이티즈) 수상소감.zip @TMA"
+    url: "https://www.youtube.com/watch?v=wxbwfu77CZQ"
 related:
 ---
 
